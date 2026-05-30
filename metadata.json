@@ -1,0 +1,6 @@
+{
+  "name": "Aura Fashion",
+  "description": "A premium fashion ecommerce experience specializing exclusively in descent, elegant women's apparel and select men's clothing, featuring interactive category showcases, dynamic lookbooks, animated product carousels, mega menus, brand marquee, and seamless shopping cart & wishlist integrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
